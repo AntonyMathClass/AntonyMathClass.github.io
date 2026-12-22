@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Matemáticas 2 - AntonyMathClass</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Quicksand:wght@400;500;600&family=Oleo+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
   <link rel="icon" href="../favicon.png" type="image/png">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -22,21 +22,50 @@
   </nav>
 
   <main>
-    <ul class="lista-temas">
-      <li><a href="tema-1-representacion-de-racionales.html">Tema 1. Representación de racionales</a></li>
-      <li><a href="tema-2-operaciones-basicas-con-racionales.html">Tema 2. Operaciones básicas con racionales</a></li>
-      <li class="tema-pendiente">Tema 3. Jerarquía de operaciones con racionales <span>(Próximamente)</span></li>
-      <li><a href="tema-4-razones-proporciones-y-porcentajes.html">Tema 4. Razones, proporciones y porcentajes</a></li>
-      <li class="tema-pendiente">Tema 5. Semejanza de triángulos <span>(Próximamente)</span></li>
-      <li class="tema-pendiente">Tema 6. Teorema de Tales <span>(Próximamente)</span></li>
-      <li class="tema-pendiente">Tema 7. Teorema de Pitágoras <span>(Próximamente)</span></li>
-      <li class="tema-pendiente">Tema 8. Trigonometría <span>(Próximamente)</span></li>
-      <li class="tema-pendiente">Tema 9. Ley de senos y cosenos <span>(Próximamente)</span></li>
-      <li><a href="tema-10-distancia-entre-dos-puntos.html">Tema 10. Distancia entre dos puntos</a></li>
-      <li><a href="tema-11-ecuacion-general-a-partir-de-la-grafica.html">Tema 11. Ecuación general a partir de la gráfica</a></li>
-      <li><a href="rectas-paralelas-perpendiculares-y-oblicuas.html">Tema 12. Rectas paralelas, perpendiculares y oblicuas</a></li>
-      <li class="tema-pendiente">Tema 13. Estadística <span>(Próximamente)</span></li>
-      <li class="tema-pendiente">Tema 14. Estadística y gráficas <span>(Próximamente)</span></li>
+    <!-- Cada tema lleva un dibujito (icono-tema) hecho con líneas, en color fucsia -->
+    <ul class="lista-temas cuadros">
+      <li><a href="tema-1-representacion-de-racionales.html">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><text x="24" y="19" font-size="16">3</text><path d="M14 24h20"/><text x="24" y="42" font-size="16">4</text></svg>
+        Representación de racionales</a></li>
+      <li><a href="tema-2-operaciones-basicas-con-racionales.html">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><text x="11" y="20" font-size="13">1</text><path d="M5 24h12"/><text x="11" y="38" font-size="13">2</text><text x="24" y="29" font-size="14">+</text><text x="37" y="20" font-size="13">1</text><path d="M31 24h12"/><text x="37" y="38" font-size="13">4</text></svg>
+        Operaciones básicas con racionales</a></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 42h40M7 42V29h11v13M18 42V15h12v27M30 42V23h11v19"/><text x="24" y="12" font-size="11">1</text><text x="12.5" y="26" font-size="11">2</text><text x="35.5" y="20" font-size="11">3</text></svg>
+        Jerarquía de operaciones con racionales <span>(Próximamente)</span></li>
+      <li><a href="tema-4-razones-proporciones-y-porcentajes.html">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><text x="24" y="35" font-size="28">%</text></svg>
+        Razones, proporciones y porcentajes</a></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 40l8-14 8 14zM22 40l11-22 11 22z"/></svg>
+        Semejanza de triángulos <span>(Próximamente)</span></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6L6 42M24 6l18 36M15 24h18M9 36h30"/></svg>
+        Teorema de Tales <span>(Próximamente)</span></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V10l32 30zM8 33h7v7"/></svg>
+        Teorema de Pitágoras <span>(Próximamente)</span></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36V12zM16 40A10 10 0 0 0 13.9 33.9"/><text x="22" y="37" font-size="9">θ</text></svg>
+        Trigonometría <span>(Próximamente)</span></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38L18 10l24 28z"/><text x="8" y="24" font-size="10">b</text><text x="35" y="22" font-size="10">a</text><text x="24" y="47" font-size="10">c</text></svg>
+        Ley de senos y cosenos <span>(Próximamente)</span></li>
+      <li><a href="tema-10-distancia-entre-dos-puntos.html">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 4v38M6 38h38M16 30L38 12"/><circle class="punto" cx="16" cy="30" r="3"/><circle class="punto" cx="38" cy="12" r="3"/></svg>
+        Distancia entre dos puntos</a></li>
+      <li><a href="tema-11-ecuacion-general-a-partir-de-la-grafica.html">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><text x="24" y="21" font-size="12">Ax+By</text><text x="24" y="38" font-size="12">+C=0</text></svg>
+        Ecuación general a partir de la gráfica</a></li>
+      <li><a href="rectas-paralelas-perpendiculares-y-oblicuas.html">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 14h40M4 26h40M32 6v36M8 44L26 4"/></svg>
+        Rectas paralelas, perpendiculares y oblicuas</a></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 42h38"/><rect x="9" y="26" width="7" height="16"/><rect x="20.5" y="12" width="7" height="30"/><rect x="32" y="20" width="7" height="22"/></svg>
+        Estadística <span>(Próximamente)</span></li>
+      <li class="tema-pendiente">
+        <svg class="icono-tema" viewBox="0 0 48 48" aria-hidden="true"><path class="relleno" d="M24 24V7A17 17 0 0 1 38.7 32.5z"/><circle cx="24" cy="24" r="17"/><path d="M24 24V7M24 24l14.7 8.5M24 24L11 35"/></svg>
+        Estadística y gráficas <span>(Próximamente)</span></li>
     </ul>
   </main>
 

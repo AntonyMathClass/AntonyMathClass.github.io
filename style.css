@@ -190,6 +190,118 @@ ul.lista-temas li.tema-pendiente span {
   color: var(--color-acento);
 }
 
+/* Lista de temas en cuadros pequeños (varios por fila) */
+ul.lista-temas.cuadros {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.8rem;
+}
+
+ul.lista-temas.cuadros li {
+  margin-bottom: 0;
+}
+
+ul.lista-temas.cuadros a {
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.4rem;
+  text-align: center;
+  border-radius: 12px;
+  padding: 0.8rem 0.7rem;
+  line-height: 1.3;
+  font-family: 'Oleo Script', cursive;
+  font-weight: 400;
+  font-size: 1.15rem;
+}
+
+/* Dibujito de cada tema (líneas en fucsia), chico y arriba del nombre */
+ul.lista-temas.cuadros .icono-tema {
+  flex: 0 0 auto;
+  display: block;
+  width: 34px;
+  height: 34px;
+  color: var(--color-acento-2);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+ul.lista-temas.cuadros .icono-tema text {
+  fill: currentColor;
+  stroke: none;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  text-anchor: middle;
+}
+
+ul.lista-temas.cuadros .icono-tema .punto {
+  fill: currentColor;
+  stroke: none;
+}
+
+ul.lista-temas.cuadros .icono-tema .relleno {
+  fill: var(--color-acento-suave);
+}
+
+/* Tema que todavía no tiene página, en forma de cuadro (borde punteado, más tenue) */
+ul.lista-temas.cuadros li.tema-pendiente {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.4rem;
+  text-align: center;
+  border-radius: 12px;
+  padding: 0.8rem 0.7rem;
+  line-height: 1.3;
+  font-family: 'Oleo Script', cursive;
+  font-size: 1.15rem;
+  background: transparent;
+}
+
+ul.lista-temas.cuadros li.tema-pendiente .icono-tema {
+  opacity: 0.5;
+}
+
+ul.lista-temas.cuadros li.tema-pendiente span {
+  display: block;
+  margin-left: 0;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.75rem;
+}
+
+/* En celular: 2 cuadros por fila, con letra y dibujito un poco más chicos */
+@media (max-width: 500px) {
+  ul.lista-temas.cuadros {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+  }
+  ul.lista-temas.cuadros a,
+  ul.lista-temas.cuadros li.tema-pendiente {
+    font-size: 0.95rem;
+    padding: 0.7rem;
+    gap: 0.4rem;
+  }
+  ul.lista-temas.cuadros .icono-tema {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+ul.lista-temas.cuadros .num-tema {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  color: var(--color-acento);
+  margin-bottom: 0.3rem;
+}
+
 footer {
   text-align: center;
   padding: 1.2rem 1rem;
