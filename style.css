@@ -1813,3 +1813,16 @@ svg.figura-barras, svg.recta-numerica {
   font-size: 0.75em;
   line-height: 1;
 }
+
+/* --- Tabla de lenguaje común / lenguaje algebraico --- */
+table.tabla-lenguaje td:last-child,
+table.tabla-lenguaje th:last-child {
+  text-align: center;
+  width: 35%;
+}
+
+table.tabla-lenguaje td:last-child {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--color-acento);
+}
